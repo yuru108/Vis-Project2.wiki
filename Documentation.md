@@ -8,7 +8,14 @@ Huy (Leo) is taking:
 
 Yuru is taking:
 - Process - Libraries used bullet point
-- Who did what
+- AI
+
+Sam:
+- Sketches 
+- Discover
+
+Dylan:
+- Section of Data
 
 ## Motivation For the Project
 
