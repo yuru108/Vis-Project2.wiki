@@ -3,7 +3,6 @@ Team members: Dylan Bok, Sam Winkelmann, Yu Jou Chang, Huy Nguyen
 
 Huy (Leo) is taking:
 - Project motivatation bullet point
-- Visualization component bullet point
 - Challenges
 
 Yuru is taking:
@@ -16,6 +15,7 @@ Sam:
 
 Dylan:
 - Section of Data
+- Visualization component bullet point
 
 ALL:
 - Who did what
