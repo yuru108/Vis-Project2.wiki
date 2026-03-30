@@ -1,6 +1,14 @@
 This is a Documentation for Data Visualization Project 2
 Team members: Dylan Bok, Sam Winkelmann, Yu Jou Chang, Huy Nguyen
 
+Huy (Leo) is taking:
+- Project motivatation bullet point
+- Visualization component bullet point
+- Challenges
+
+Yuru is taking:
+- Process - Libraries used bullet point
+- Who did what
 
 ## Motivation For the Project
 
