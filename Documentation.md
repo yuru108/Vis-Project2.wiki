@@ -17,6 +17,10 @@ Sam:
 Dylan:
 - Section of Data
 
+ALL:
+- Who did what
+- Video (maybe) or 1-2 people can take it
+
 ## Motivation For the Project
 
 ## Data
