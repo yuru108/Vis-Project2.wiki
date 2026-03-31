@@ -29,6 +29,36 @@ Another key motivation was to create an interactive user experience. Instead of 
 
 ## Data
 
+### Data Selection Rationale
+
+Our project intentionally goes far beyond the minimum set of fields required to build a basic 311‑service visualization. While the core attributes—**SR_TYPE, SR_TYPE_DESC, PRIORITY, DEPT_NAME, METHOD_RECEIVED, NEIGHBORHOOD, TIME_RECEIVED, DATE_CREATED, PLANNED_COMPLETION_DAYS, DATE_CLOSED**—are sufficient for a simple plot‑and‑filter map, they do not capture the full operational context of how Cincinnati’s service requests move through the system.
+
+To support deeper analysis, future expansion, and more meaningful visualizations, we retained a significantly broader set of fields, including:
+
+- **Service metadata:** SR_TYPE, SR_TYPE_DESC, PRIORITY  
+- **Departmental structure:** DEPT_CODE, DEPT_NAME, DEPT_DIVISION  
+- **Location detail:** ADDRESS, LOCATION, NEIGHBORHOOD, ZIPCODE, LATITUDE, LONGITUDE, COMMUNITY_COUNCIL_NEIGHBORHOOD  
+- **Submission details:** METHOD_RECEIVED, DATE_TIME_RECEIVED, TIME_RECEIVED  
+- **Lifecycle timestamps:** DATE_CREATED, DATE_CLOSED, DATE_STATUS_CHANGE, TIME_STATUS_CHANGE, DATE_LAST_UPDATE, TIME_LAST_UPDATE  
+- **Operational planning fields:** PLANNED_RESPONSE_TIME, PLANNED_END_DATE, PLANNED_COMPLETION_DAYS, DATE_REVISED_COMPLETION, DATE_REVISED_COMPLETION_REASON  
+- **Dispatch and collection fields:** DATE_DISPATCHED, TIME_DISPATCHED, COLLECTION_DAY, COLLECTION_ROUTE, COLLECTION_DIST, COLLECTION_SPECIAL_DATE  
+- **Property and street attributes:** PROPTY_CITY_OWNED_YN, PROPTY_CITY_DEPT_OWNER, STREET_NO, STREET_DIRECTION, STREET_NAME  
+- **Specialized fields:** REQUEST_RETURN_CALL, NUM_POTHOLES, POLICE_DISTRICT, POLICE_RPT_AREA  
+
+### Why We Kept More Than the Minimum
+
+Keeping this expanded set of fields served several purposes:
+
+- **Future‑proofing the project:** The additional fields allow us to build richer views—such as departmental performance dashboards, neighborhood‑level comparisons, or temporal analyses—without re‑extracting or re‑cleaning the dataset.  
+- **Supporting exploratory analysis:** Many insights discovered during development came from fields not included in the minimum requirements. Retaining them gave us flexibility to test hypotheses, validate assumptions, and better understand the data’s structure.  
+- **Enabling multi‑dimensional visualizations:** Fields like dispatch times, revised completion dates, or police district boundaries open the door to layered maps, timelines, and performance metrics that go beyond simple point plotting.
+
+### Data Reduction and Cleaning
+
+Although we kept a wide range of fields, the dataset was not used “as‑is.” A PowerShell script was used to systematically remove columns that were clearly irrelevant, redundant, or unusable. This ensured that the final dataset remained manageable while still preserving analytical depth.
+
+---
+
 ## Sketches
 
 ## Visualization Components
