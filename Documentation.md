@@ -62,6 +62,9 @@ Although we kept a wide range of fields, the dataset was not used “as‑is.”
 ---
 
 ## Sketches
+Basic Sketch concept - 
+<img width="887" height="463" alt="image" src="https://github.com/user-attachments/assets/da9c1fb9-8e8d-4adc-bf23-6657172d29a7" />
+
 
 ## Visualization Components
 
