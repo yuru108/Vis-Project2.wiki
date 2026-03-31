@@ -41,19 +41,21 @@ ALL:
 
 ### Structure
 
-`Vis-Project2/`
-`├─ index.html          # Main dashboard entry point and layout`
-`├─ css/`
-`│  ├─ style.css        # Global dashboard layout and UI components`
-`│  └─ timeline.css     # Specific styling for the D3 timeline`
-`├─ data/`
-`│  └─ Cincinnati311.csv # Source dataset of 311 service requests`
-`├─ js/`
-`│  ├─ main.js          # App controller: data loading, cleaning, and global state`
-`│  ├─ leafletMap.js    # Map logic: point styling, map brush, and heatmap toggle`
-`│  ├─ timeline.js      # Timeline: rendering, hover tooltips, and playback`
-`│  └─ barchart.js      # Attributes: stacked bar charts and category selection`
-`└─ powerScript.ps1     # The Script used for initial data preprocessing`
+```
+Vis-Project2/
+├─ index.html          # Main dashboard entry point and layout
+├─ css/
+│  ├─ style.css        # Global dashboard layout and UI components
+│  └─ timeline.css     # Specific styling for the D3 timeline
+├─ data/
+│  └─ Cincinnati311.csv # Source dataset of 311 service requests
+├─ js/
+│  ├─ main.js          # App controller: data loading, cleaning, and global state
+│  ├─ leafletMap.js    # Map logic: point styling, map brush, and heatmap toggle
+│  ├─ timeline.js      # Timeline: rendering, hover tooltips, and playback
+│  └─ barchart.js      # Attributes: stacked bar charts and category selection
+└─ powerScript.ps1     # The Script used for initial data preprocessing
+```
 
 ### How to Access & Run
 
