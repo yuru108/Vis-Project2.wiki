@@ -107,6 +107,14 @@ The bar charts offer a summarized view of the data and are fully synchronized wi
 ---
 
 ## Discovery Possibilities
+The customization options in our project allow the user to explore and discover many patterns relating to the 311 data.  
+By selecting one of the bars at the bottom, it will filter the data on the map and in the timeline, which allows the user to see more specific data, especially relating to individual neighborhoods.  It's very easy to see the difference between neighborhoods by toggling between them.  An interesting discovery here is the very large spike in September for East Price Hill.  The overall activity for this time period was pretty low, so we can tell something happened locally to cause all the activity.
+<img width="2201" height="1222" alt="image" src="https://github.com/user-attachments/assets/a0b3d72a-1fb2-4569-a9ba-0d0e1c2aef50" />
+Brushing on the map affects the other visualizations, so you can see how certain time periods distribute according to neighborhood, contact method, department, and priority.  The user can also combine these filters, by highlighting the map and then highlighting the timeline to see how the data reflects in the bar charts, or they could select a bar and brush the map to see how the distribution looks on the timeline.  The customization allows the user to see many different patterns however they can think to combine them.
+
+<img width="969" height="536" alt="image" src="https://github.com/user-attachments/assets/c400f9e1-6be6-47d3-b9d6-53a549ca493b" />
+<img width="2185" height="1241" alt="image" src="https://github.com/user-attachments/assets/cbb5838b-59d3-4f42-a272-b1610eaaff8b" />
+
 
 ## Process, Libraries, Code Structure, Link to Code
 
