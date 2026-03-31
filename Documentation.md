@@ -199,6 +199,12 @@ Level 7: I was also primarily responsible for the implementation of the heatmap 
 
 **_Yu Jou_:**
 
+Level 2 – Timeline Visualization
+I was responsible for designing and implementing the Timeline component, which serves as the primary view for temporal analysis of the 311 service requests. I developed the core functionality and user interface for the daily trend chart, ensuring it accurately reflects call volumes over the year.
+
+Level 4 & 5 – Linked Interactions and Cross-Filtering Logic
+I also architected the interactive logic that connects visualization components. I implemented and refactored the cross-chart interaction system, allowing for seamless linked filtering across the timeline and map. This included developing the data filtration engine that updates the entire dashboard state when a selection is made. I also implemented the map brush mode toggle, enabling users to switch between different interaction states to explore spatial and attribute data simultaneously.
+
 **_Huy_:**
 
 Level 1 - Set up the leaflet map
