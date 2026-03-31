@@ -65,6 +65,47 @@ Although we kept a wide range of fields, the dataset was not used “as‑is.”
 
 ## Visualization Components
 
+### Map Interactions
+
+- **Color‑By Control** — A dropdown that changes how each point on the map is colored. Users can switch between attributes such as priority, neighborhood, or time‑to‑close to reveal different patterns in the data.  
+
+![getsitecontrol__compress-gif__free](https://github.com/user-attachments/assets/9008d53e-ac92-4ab8-b517-820f688c7b31)
+
+- **Heatmap Toggle** — A button that transforms the individual points into a heatmap representation, making it easier to see clusters and density patterns across the city.  
+
+![getsitecontrol__compress-gif__free (1)](https://github.com/user-attachments/assets/f7decae8-1196-480d-a63a-33e8c0fef028)
+
+- **Brush Tool** — When activated, the brush allows users to click‑and‑drag across the map to isolate a specific region. Only the selected points remain active, and the timeline and bar charts automatically update to reflect that subset.  
+
+![getsitecontrol__compress-gif__free (2)](https://github.com/user-attachments/assets/09888196-c7d0-46e8-ba96-a7b5f1c9278b)
+
+- **Service Type Selector & Search** — A dropdown paired with a search bar that lets users quickly filter which service types appear on the map and bar charts. This avoids scrolling through a long list and makes it easy to focus on a single category or a small group.  
+
+![getsitecontrol__compress-gif__free (3)](https://github.com/user-attachments/assets/181e5bb8-edd3-4bb7-9985-8e8a06450585)
+
+### Timeline Interaction
+
+The timeline provides a temporal view of the dataset and is tightly linked to the map and bar charts.
+
+- Users can drag across the timeline to limit the visible data to a specific date range.
+- The play button animates the data over time, allowing users to watch how service requests evolve across the city.  
+
+![getsitecontrol__compress-gif__free (5)](https://github.com/user-attachments/assets/e4816672-16f6-4cf2-964d-2fa846d4aa0a)
+
+![getsitecontrol__compress-gif__free (4)](https://github.com/user-attachments/assets/380b8c77-6431-457c-a6c1-5bd4081d6d1c)
+
+### Bar Chart Interaction
+
+The bar charts offer a summarized view of the data and are fully synchronized with the map and timeline.
+
+- Each bar represents a grouped value, such as counts by neighborhood or service type.
+- Clicking a bar filters the entire system, updating the map and timeline to show only the selected subset.
+- The bar charts support both broad overviews and precise filtering, making them useful for exploring patterns at multiple levels.  
+
+![getsitecontrol__compress-gif__free (6)](https://github.com/user-attachments/assets/5bb7ee3b-ecdf-4111-8968-f9828c3236b9)
+
+---
+
 ## Discovery Possibilities
 
 ## Process, Libraries, Code Structure, Link to Code
