@@ -27,6 +27,8 @@ We were motivated by the need to better understand spatial patterns and trends w
 
 Another key motivation was to create an interactive user experience. Instead of using static charts, we created this project to expose users with engaging data visualizations through filtering, brushing, and animation. This interactivity helps them uncover insights like how service requests evolve over time or how specific subsets of data compare to the overall dataset. The goal of this project is to transform complex data into meaningful visual exploration tools.
 
+---
+
 ## Data
 
 ### Data Selection Rationale
@@ -73,6 +75,7 @@ Although we kept a wide range of fields, the dataset was not used “as‑is.”
 * Leaflet.heat: A specialized plugin used to aggregate thousands of points into a performant Heatmap mode for density analysis.
 * Google Fonts (Inter): Integrated to ensure clean, modern, and highly legible typography across all dashboard UI elements.
 
+
 ### Structure
 
 ```
@@ -98,6 +101,8 @@ Vis-Project2/
   1. Clone the repo from [Github](https://github.com/yuru108/Vis-Project2)
   2. Run it with any local server
 
+---
+
 ## Challenges + Future Work
 
 One of the challenges we ran into was handling performance issues when rendering a large number of data points on the leaflet map. Since each data point is represented as a visual element, updating their positions during map interactions like zooming and dragging caused big lags. We realized that optimizing rendering by limiting the number of displayed points was one thing that was necessary to make smooth interactions.
@@ -114,6 +119,23 @@ One potential improvement is transitioning from SVG-based rendering to a canvas-
 ## Who did what- describe who did which part of the project
 
 **Dylan:**
+
+Level 1 – Environment Setup and Data Preparation
+
+I was responsible for getting the project off the ground by setting up the initial development environment, integrating the starter code, and ensuring the project structure was ready for collaborative work. A major part of this phase involved preparing the dataset. The raw 311 data contained many unnecessary or inconsistent fields, so I created a PowerShell script to clean, filter, and standardize the data into a format that was easier to work with throughout the rest of the project.
+
+Level 6 – Additional Service Types
+
+My primary responsibility for this milestone was expanding the system to support multiple service types beyond the initial example. I refined the existing codebase and implemented a selection mechanism that allows users to choose which service categories they want to visualize. This selection dynamically updates both the map and the bar charts, ensuring the interface stays consistent across all views. I also built the key UI component that displays the names of all available service types, making the system more intuitive and scalable.
+
+Additional Contributions – Bug Fixes
+
+Throughout development, I frequently handled bug‑fixing tasks, especially issues introduced during branch merges or from inconsistencies in the starter code. Some bugs were minor visual glitches, while others affected data flow or rendering. Even when the issues weren’t critical, I prioritized resolving them to keep the project stable and maintain a clean user experience.
+
+Additional Contributions – Styling and Visual Design
+
+I was also responsible for shaping the final look and feel of the webpage. While the project would have functioned without these improvements, I felt it was important for the interface to reflect the quality of the work behind it. I refined the layout, styling, and visual presentation so the final product felt cohesive and polished rather than empty or unfinished. These changes helped ensure that the visual design supported the functionality instead of distracting from it.
+
 
 **Sam:**
 
