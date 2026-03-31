@@ -68,6 +68,9 @@ Vis-Project2/
 
 ## Use of AI
 
+- Code Debugging: Assisting in identifying and resolving bugs.
+- Drafting Documentation: Generate initial outlines and structural drafts for project documentation, ensuring all technical requirements are covered.
+
 ## Who did what- describe who did which part of the project
 
 ## Demo Video
