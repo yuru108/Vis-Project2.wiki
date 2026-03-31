@@ -159,7 +159,7 @@ One potential improvement is transitioning from SVG-based rendering to a canvas-
 
 ## Who did what- describe who did which part of the project
 
-**Dylan:**
+**_Dylan_:**
 
 Level 1 – Environment Setup and Data Preparation
 
@@ -178,11 +178,11 @@ Additional Contributions – Styling and Visual Design
 I was also responsible for shaping the final look and feel of the webpage. While the project would have functioned without these improvements, I felt it was important for the interface to reflect the quality of the work behind it. I refined the layout, styling, and visual presentation so the final product felt cohesive and polished rather than empty or unfinished. These changes helped ensure that the visual design supported the functionality instead of distracting from it.
 
 
-**Sam:**
+**_Sam_:**
 
-**Yu Jou:**
+**_Yu Jou_:**
 
-**Huy:**
+**_Huy_:**
 
 Level 1 - Set up the leaflet map
 
