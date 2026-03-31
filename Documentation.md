@@ -83,4 +83,24 @@ One potential improvement is transitioning from SVG-based rendering to a canvas-
 
 ## Who did what- describe who did which part of the project
 
+**Dylan:**
+
+**Sam:**
+
+**Yu Jou:**
+
+**Huy:**
+
+Level 1 - Set up the leaflet map
+
+I configured the Leaflet map by centering it on Cincinnati and defining zoom levels. Also implemented interactive tooltips with improved styling and hover effects like enlarging data points on hover for better visibility. Additionally, I handled data quality issues by filtering out records without coordinates and displaying the number of missing data points below the map.
+
+Level 4 - Added brushing methods
+
+Implemented brushing functionality to allow users to filter subsets of the data. I also resolved issues with incorrectly displayed data outside Cincinnati during zooming and filtering.
+
+Level 8 - Animate the timeline
+
+I developed the animation for the timeline by adding play and pause controls to guide the brushing process over time. This feature updates the visualization to reflect changes in the dataset across time intervals. I also ensured smooth interaction between the animation and the map updates.
+
 ## Demo Video
