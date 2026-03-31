@@ -191,6 +191,12 @@ I was also responsible for shaping the final look and feel of the webpage. While
 
 **_Sam_:**
 
+Level 3: I was first responsible for adding in the bar chart visualizations of the other data attributes.  I pulled the data in and transferred it into the bar charts, since that data was not available visibly on the map, so this allows the users to see more detail without having to hover for tooltips.
+
+Level 4: I also worked on the Linked interactions relating to the bar charts, so that interacting with the map and the timeline would affect the data on the bar charts in real time.  I also added in the ability to filter a single bar to single out that subset of the data on the map and the timeline.
+
+Level 7: I was also primarily responsible for the implementation of the heatmap functionality.  This allows the user to see the relative distribution of the data, especially when coupled together with brushing on either the timeline or the selection of a single bar from a bar chart. It looks especially good when combined with the timeline play feature, as it shows how the concentration changes over time for the year.
+
 **_Yu Jou_:**
 
 **_Huy_:**
