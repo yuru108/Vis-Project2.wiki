@@ -70,6 +70,12 @@ Vis-Project2/
 
 ## Challenges + Future Work
 
+One of the challenges we ran into was handling performance issues when rendering a large number of data points on the leaflet map. Since each data point is represented as a visual element, updating their positions during map interactions like zooming and dragging caused big lags. We realized that optimizing rendering by limiting the number of displayed points was one thing that was necessary to make smooth interactions.
+
+Another challenge was managing the integration between multiple components, which involves the map, user interactions like brushing and animation, data processing, etc. It is a little challenging to keep these components synchronized. One example is updating highlighted points correctly when brushing or filtering. This action requires careful state management. Additionally, implementing the timeline animation makes it complicated to control playback and update the visualization over time as we have to consider every bar chart, timeline, and map to update as the brushing slide from left to right.
+
+One potential improvement is transitioning from SVG-based rendering to a canvas-based approach which could make visualization to handle significantly larger datasets without performance issues. Additionally, the timeline animation could also be expanded with better controls like adjustable playback speed and the ability to jump to specific time ranges.
+
 ## Use of AI
 
 - Code Debugging: Assisting in identifying and resolving bugs.
