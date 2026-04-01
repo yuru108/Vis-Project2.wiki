@@ -1,26 +1,6 @@
 This is a Documentation for Data Visualization Project 2
 Team members: Dylan Bok, Sam Winkelmann, Yu Jou Chang, Huy Nguyen
 
-Huy (Leo) is taking:
-- Project motivatation bullet point
-- Challenges
-
-Yuru is taking:
-- Process - Libraries used bullet point
-- AI
-
-Sam:
-- Sketches 
-- Discover
-
-Dylan:
-- Section of Data
-- Visualization component bullet point
-
-ALL:
-- Who did what
-- Video (maybe) or 1-2 people can take it
-
 ## Motivation For the Project
 
 We were motivated by the need to better understand spatial patterns and trends within large datasets, especially those involving geographic information systems such as potholes service requests. Raw data tables make it a bit difficult to identify meaningful insights when there are thousands of records that include location, time, neighborhood, and such. By visualizing this data on a leaflet map, users can absolutely understand the ease of exploring patterns like response times, priority, neighborhoods, and departments.
